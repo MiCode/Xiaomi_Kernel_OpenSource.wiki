@@ -95,7 +95,7 @@ You can find the kernel in this directory.
 If you want to flash this,you must unpack boot.img,replace kernel, repack boot.img.
 Some device need dtbo.img, so you must repack dtbo.img.
 
-### NOTE:if you make boot cant boot, pls try to use qcom clang and dtc match tag
+###  NOTE:If your compiled kernel cannot boot, pls use clang >= 6.0.9
 
 Here we focus only on compiling the kernel.
 Please go to xda or Google search how to repack boot.img and repack dtbo.img

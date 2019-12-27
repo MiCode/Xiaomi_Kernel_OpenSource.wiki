@@ -110,6 +110,10 @@ In android source code (caf), It is already setup environment. like O=out/target
 it's not a problem with kernel at all!
 This can be fixed by redirecting output to a out folder as done in steps above
 
+# About LLVM tools
+Android Q, We use snapdragon-llvm-compiler-android 8.0 or later that you get it from the link.
+https://developer.qualcomm.com/software/snapdragon-llvm-compiler-android/tools
+
 # How to Get Help ?
 
 If you follow this guide and still got some errors and you know that this is the problem with kernel than make a issue with link to your kernel.log file ( you'll find it in your kernel directory ), you can use any paste services to upload it like

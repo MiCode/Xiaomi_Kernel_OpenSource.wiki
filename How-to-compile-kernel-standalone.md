@@ -111,7 +111,7 @@ it's not a problem with kernel at all!
 This can be fixed by redirecting output to a out folder as done in steps above
 
 # About LLVM tools
-Android Q, We use snapdragon-llvm-compiler-android 8.0 or later that you get it from the link.
+Android Q, Qcom platform , We use snapdragon-llvm-compiler-android 8.0 or later that get it from the link.
 https://developer.qualcomm.com/software/snapdragon-llvm-compiler-android/tools
 
 # How to Get Help ?
